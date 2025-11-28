@@ -1,0 +1,126 @@
+backend/middleware/authMiddleware.js
+- protect = async (req, res, next)
+- salesOnly = (req, res, next)
+- managerOnly = (req, res, next)
+
+backend/routes/adminRoutes.js
+- ensureAdmin = (req, res, next)
+
+backend/utils/emailService.js
+- sendEmail = async ({ to, subject, text, html })
+
+backend/routes/salesJourneyRoutes.js
+- getRequirementAveragePrice = (option)
+- getCurrentMonthRange = () =>
+- getCurrentWeekRange = () =>
+
+backend/controllers/authController.js
+- sendOtpEmail = async (email, otp)
+
+frontend/src/api/index.js
+- setToken = (token)
+
+frontend/src/components/Sidebar.jsx
+- Sidebar() [React component]
+- handleLogout = () =>
+
+frontend/src/pages/AddMember.jsx
+- AddMember() [React component]
+- handleChange = (e)
+- handleSubmit = async (e)
+
+frontend/src/pages/AdminLayout.jsx
+- AdminLayout() [React component]
+- fetchStats = async () =>
+- handleRefresh = () =>
+- fetchCompanies = async () =>
+- GlassCard({ title, value, gradient, icon, color }) [React component]
+
+frontend/src/pages/AdminManagers.jsx
+- ManagerCard({ manager, team = [] }) [React component]
+- AdminManagers() [React component]
+- load = async () =>
+
+frontend/src/pages/App.jsx
+- App() [React component]
+
+frontend/src/pages/Companies.jsx
+- CompanyDetailModal({ isOpen, onClose, company, salesTeam }) [React component]
+- CompaniesPage() [React component]
+- openCompanyDetail = (company)
+- closeCompanyDetail = () =>
+- HiStar({ className }) [presentational SVG component]
+- HiPlus({ className }) [presentational SVG component]
+
+frontend/src/pages/HomePage.jsx
+- HomePage() [React component]
+- NavItem({ to, children }) [presentational component]
+
+frontend/src/pages/LiveLocation.jsx
+- LiveLocation() [React component]
+
+frontend/src/pages/ManagerDashboard.jsx
+- StatCard({ icon, label, value, accent }) [presentational component]
+- EmptyState({ icon, title, subtitle }) [presentational component]
+- ManagerLayout() [React component]
+- ManagerMembers() [React component]
+- refresh = async () =>
+- handleAssign = async () =>
+- handleUnassign = async () =>
+- ManagerMemberReport() [React component]
+
+frontend/src/pages/MemberReport.jsx
+- MemberReport() [React component]
+- AttendanceModal({ isOpen, onClose, attendance }) [React component]
+- FeedbackModal({ isOpen, onClose, feedback, company }) [React component]
+
+frontend/src/pages/Members.jsx
+- LiveLocationModal({ isOpen, onClose, member }) [React component]
+- calculateDistance = (lat1, lon1, lat2, lon2)
+- MembersTable({ members, loading, onViewLive, onDelete }) [React component]
+- Members() [React component]
+- fetchMembers = async () =>
+- handleViewLive = (member)
+- closeLiveModal = () =>
+- openDeleteModal = (member)
+- closeDeleteModal = () =>
+- handleDeleteConfirmed = async () =>
+- Modal({ children, onClose }) [React component]
+
+frontend/src/pages/Reports.jsx
+- Reports() [React component]
+- CompanyModal({ company, isOpen, onClose }) [React component]
+
+frontend/src/pages/SalesDashboard.jsx
+- RoutingControl({ start, end }) [React component]
+- createMarker: function (i, waypoint, n) [object method passed to plugin]
+- SalesDashboard() [React component]
+- fetchJourneys = async () =>
+- fetchStats = async () =>
+- handleChange = (e)
+- handleSubmit = async (e)
+- markTodayAttendance = () =>
+- GlassCard({ title, value, gradient, icon, color, subtitle }) [React component]
+- JourneyCard({ journey, index, onUpdate }) [React component]
+- markAttendance = async () =>
+- closeMeet = async () =>
+- handleGenerateQuote = async () =>
+- calculateRoute = async () =>
+- FeedbackForm({ journey, onClose, onUpdate }) [React component]
+- handleSubmit = async (e) [inside FeedbackForm]
+- QuoteForm({ journey, onClose, onUpdate }) [React component]
+- handleGenerateQuote = async () => [inside QuoteForm]
+
+frontend/src/pages/auth/ForgotPassword.jsx
+- ForgotPassword() [React component]
+- handleSubmit = async (e)
+
+frontend/src/pages/auth/Login.jsx
+- Login() [React component]
+- handleChange = (e)
+- handleSubmit = async (e)
+
+frontend/src/pages/auth/ResetPassword.jsx
+- ResetPassword() [React component]
+- handleChange = (e)
+- handleSubmit = async (e)
